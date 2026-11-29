@@ -14,7 +14,7 @@
 | [robodk-pick-and-place](robodk-pick-and-place) | **RoboDK·Python 자동 조립·적재 공정** 🏆 경북대 혁신아카데미 로봇분야 대상 | 기준 위치 하나로 12칸 위치를 계산해 조립·적재를 스크립트 한 번에 자동 반복 | [Notion](https://app.notion.com/p/04-RoboDK-Python-427a7374718f81a7b5f5eb316f37b8bb) |
 | [canoe-capl-vehicle](canoe-capl-vehicle) | **CANoe·CAPL 차량 제어 시스템** | CAN 통신 가상 차량에서 주행 중 변속을 막는 이중 안전 장치 구현, 재현 그래프로 확인 | [Notion](https://app.notion.com/p/05-CANoe-CAPL-427a7374718f81ad8104cd9fe39180eb) |
 | [tomato-monitoring](tomato-monitoring) | **라즈베리파이 토마토 생육 환경 모니터링** | 센서 5종을 안전하게 결선하고, 측정값과 조치 안내를 웹 대시보드에 실시간 표시 | [Notion](https://app.notion.com/p/06-427a7374718f81939e11d509c0537be6) |
-| [stm32-baremetal](stm32-baremetal) | **STM32F103 베어메탈 드라이버 개발** (교육 프로젝트) | 라이브러리 없이 레지스터를 직접 다뤄 26단계 구현, L298N 모터 정·역방향 제어 | [Notion](https://app.notion.com/p/07-STM32F103-427a7374718f81759704f81a4657b33e) |
+| [stm32-baremetal](stm32-baremetal) | **STM32F103 베어메탈 드라이버 개발** (교육 프로젝트) | 라이브러리 없이 레지스터를 직접 다뤄 26단계 구현, L298N 모터 정방향·역방향 제어 | [Notion](https://app.notion.com/p/07-STM32F103-427a7374718f81759704f81a4657b33e) |
 
 ## 팀 프로젝트 (PNT 부트캠프)
 
