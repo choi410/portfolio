@@ -10,3 +10,11 @@
 | [canoe-capl-vehicle](canoe-capl-vehicle) | CANoe·CAPL 차량 제어 시스템 | CANoe, CAPL, CANdb++ (DBC) |
 | [stm32-baremetal](stm32-baremetal) | STM32F103 Black Pill 베어메탈 드라이버 개발 (실습 26개 + L298N 모터 제어) | C, ARM Cortex-M3, 레지스터 제어, Makefile |
 | [tomato-monitoring](tomato-monitoring) | 라즈베리파이 기반 토마토 생육 환경 모니터링 | Raspberry Pi, Python, Flask, GPIO·I2C·UART |
+
+## 팀 프로젝트 (경북대 PNT 부트캠프)
+
+| 폴더 | 프로젝트 | 기술 |
+|---|---|---|
+| [team-credit-risk-classification](team-credit-risk-classification) | 대출 연체 위험 분류 모델 (3인) | scikit-learn, XGBoost, Pipeline |
+| [team-steel-defect-classification](team-steel-defect-classification) | 강판 표면 결함 이미지 분류 (3인) | PyTorch, timm, Grad-CAM |
+| [team-korean-chatbot](team-korean-chatbot) | 한국어 챗봇 응답 생성 (3인) | PyTorch, Transformers, KoBART |
